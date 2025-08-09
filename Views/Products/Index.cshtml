@@ -1,0 +1,238 @@
+﻿@model List<EFDbFirstApporachExample.Models.Product>
+
+@{
+    ViewBag.Title = "Index";
+    Layout = "~/Views/Shared/_LayoutPage1.cshtml";
+}
+
+<a href="/products/create">Create</a>
+<form class="form-inline" action="/products/index">
+    <label for="search">Search</label>
+    <input type="search" class="form-control" id="search" name="search" placeholder="Search" value="@ViewBag.search" />
+    <button type="submit" class="btn btn-primary">GO</button>
+</form>
+
+<table class="table">
+    <tr class="table-secondary">
+        <th style="width: 15%">
+            Photo
+        </th>
+        <th style="width: 10%">
+            @if (ViewBag.IconClass == "fa-sort-desc")
+            {
+                <a href="/products/index?SortColumn=ProductID&IconClass=fa-sort-asc">
+                    Product ID @if (ViewBag.SortColumn == "ProductID")
+                    {<i class="fa @ViewBag.IconClass"></i>}
+                </a>
+            }
+            else
+            {
+                <a href="/products/index?SortColumn=ProductID&IconClass=fa-sort-desc">
+                    Product ID @if (ViewBag.SortColumn == "ProductID")
+                    {<i class="fa @ViewBag.IconClass"></i>}
+                </a>
+            }
+        </th>
+        <th style="width: 30%">
+            @if (ViewBag.IconClass == "fa-sort-desc")
+            {
+                <a href="/products/index?SortColumn=ProductName&IconClass=fa-sort-asc">
+                    Product Name @if (ViewBag.SortColumn == "ProductName")
+                    {<i class="fa @ViewBag.IconClass"></i>}
+                </a>
+            }
+            else
+            {
+                <a href="/products/index?SortColumn=ProductName&IconClass=fa-sort-desc">
+                    Product Name @if (ViewBag.SortColumn == "ProductName")
+                    {<i class="fa @ViewBag.IconClass"></i>}
+                </a>
+            }
+        </th>
+        <th style="width: 5%">
+            @if (ViewBag.IconClass == "fa-sort-desc")
+            {
+                <a href="/products/index?SortColumn=Price&IconClass=fa-sort-asc">
+                    Price @if (ViewBag.SortColumn == "Price")
+                    {<i class="fa @ViewBag.IconClass"></i>}
+                </a>
+            }
+            else
+            {
+                <a href="/products/index?SortColumn=Price&IconClass=fa-sort-desc">
+                    Price @if (ViewBag.SortColumn == "Price")
+                    {<i class="fa @ViewBag.IconClass"></i>}
+                </a>
+            }
+        </th>
+        <th style="width: 10%">
+            @if (ViewBag.IconClass == "fa-sort-desc")
+            {
+                <a href="/products/index?SortColumn=DateOfPurchase&IconClass=fa-sort-asc">
+                    Date of Purchase @if (ViewBag.SortColumn == "DateOfPurchase")
+                    {<i class="fa @ViewBag.IconClass"></i>}
+                </a>
+            }
+            else
+            {
+                <a href="/products/index?SortColumn=DateOfPurchase&IconClass=fa-sort-desc">
+                    Date of Purchase @if (ViewBag.SortColumn == "DateOfPurchase")
+                    {<i class="fa @ViewBag.IconClass"></i>}
+                </a>
+            }
+        </th>
+        <th style="width: 10%">
+            @if (ViewBag.IconClass == "fa-sort-desc")
+            {
+                <a href="/products/index?SortColumn=AvailabilityStatus&IconClass=fa-sort-asc">
+                    Availability Status @if (ViewBag.SortColumn == "AvailabilityStatus")
+                    {<i class="fa @ViewBag.IconClass"></i>}
+                </a>
+            }
+            else
+            {
+                <a href="/products/index?SortColumn=AvailabilityStatus&IconClass=fa-sort-desc">
+                    Availability Status @if (ViewBag.SortColumn == "AvailabilityStatus")
+                    {<i class="fa @ViewBag.IconClass"></i>}
+                </a>
+            }
+        </th>
+        <th style="width: 10%">
+            @if (ViewBag.IconClass == "fa-sort-desc")
+            {
+                <a href="/products/index?SortColumn=Category&IconClass=fa-sort-asc">
+                    Category @if (ViewBag.SortColumn == "Category")
+                    {<i class="fa @ViewBag.IconClass"></i>}
+                </a>
+            }
+            else
+            {
+                <a href="/products/index?SortColumn=Category&IconClass=fa-sort-desc">
+                    Category @if (ViewBag.SortColumn == "Category")
+                    {<i class="fa @ViewBag.IconClass"></i>}
+                </a>
+            }
+        </th>
+        <th style="width: 10%">
+            @if (ViewBag.IconClass == "fa-sort-desc")
+            {
+                <a href="/products/index?SortColumn=Brand&IconClass=fa-sort-asc">
+                    Brand @if (ViewBag.SortColumn == "Brand")
+                    {<i class="fa @ViewBag.IconClass"></i>}
+                </a>
+            }
+            else
+            {
+                <a href="/products/index?SortColumn=Brand&IconClass=fa-sort-desc">
+                    Brand @if (ViewBag.SortColumn == "Brand")
+                    {<i class="fa @ViewBag.IconClass"></i>}
+                </a>
+            }
+        </th>
+        <th style="width: 5%">
+            @if (ViewBag.IconClass == "fa-sort-desc")
+            {
+                <a href="/products/index?SortColumn=Active&IconClass=fa-sort-asc">
+                    Active @if (ViewBag.SortColumn == "Active")
+                    {<i class="fa @ViewBag.IconClass"></i>}
+                </a>
+            }
+            else
+            {
+                <a href="/products/index?SortColumn=Active&IconClass=fa-sort-desc">
+                    Active @if (ViewBag.SortColumn == "Active")
+                    {<i class="fa @ViewBag.IconClass"></i>}
+                </a>
+            }
+        </th>
+        <th style="width: 10%">Actions</th>
+    </tr>
+    @foreach (var item in Model)
+    {
+        <tr>
+            <td>
+                @if (item.Photo != null)
+                {
+                    <img src="data:img;base64, @item.Photo" alt="Item Photo" width="100px" />
+                }
+            </td>
+            <td>@item.ProductID</td>
+            <td>@item.ProductName</td>
+            <td>
+                @if (item.Price.HasValue)
+                {
+                    @item.Price.Value.ToString("C")
+                }
+            </td>
+            <td>
+                @if (item.DateOfPurchase != null)
+                {
+                    @item.DateOfPurchase.Value.ToString("d/M/yyyy")
+                }
+            </td>
+            <td>@item.AvailabilityStatus</td>
+            <td>
+                @if (item.CategoryID.HasValue && item.Category != null)
+                {
+                    @item.Category.CategoryName
+                }
+            </td>
+            <td>
+                @if (item.BrandID.HasValue && item.Brand != null)
+                {
+                    @item.Brand.BrandName
+                }
+            </td>
+            <td>@item.Active</td>
+            <td>
+                <a href="/products/details/@item.ProductID">Details</a> |
+                <a href="/products/edit/@item.ProductID">Edit</a> |
+                <a href="/products/delete/@item.ProductID">Delete</a>
+            </td>
+        </tr>
+
+    }
+    <tr>
+        <td colspan="9">
+            @{
+                int prevPageNo = ViewBag.PageNo - 1;
+                if (prevPageNo <= 0)
+                {
+                    prevPageNo = 1;
+                }
+
+                int nextPageNo = ViewBag.PageNo + 1;
+                if (nextPageNo >= ViewBag.NumPages)
+                {
+                    nextPageNo = ViewBag.NumPages;
+                }
+            }
+            <ul class="pagination justify-content-center">
+                <li class="page-item">
+                    <a class="page-link" href="/products/index?SortColumn=@ViewBag.SortColumn&IconClass=@ViewBag.IconClass&PageNo=@(ViewBag.PageNo - 1)">Prev</a>
+                </li>
+                @for (int i = 0; i < ViewBag.NumPages; i++)
+                {
+                    if ((i + 1) == ViewBag.PageNo)
+                    {
+                        <li class="page-item active">
+                            <a class="page-link" href="/products/index?SortColumn=@ViewBag.SortColumn&IconClass=@ViewBag.IconClass&PageNo=@(1+i)">@(i + 1)</a>
+                        </li>
+                    }
+                    else
+                    {
+                        <li class="page-item">
+                            <a class="page-link" href="/products/index?SortColumn=@ViewBag.SortColumn&IconClass=@ViewBag.IconClass&PageNo=@(1+i)">@(i + 1)</a>
+                        </li>
+                    }
+
+
+                }
+                <li class="page-item">
+                    <a class="page-link" href="/products/index?SortColumn=@ViewBag.SortColumn&IconClass=@ViewBag.IconClass&PageNo=@(ViewBag.PageNo + 1)">Next</a>
+                </li>
+            </ul>
+        </td>
+    </tr>
+</table>
+

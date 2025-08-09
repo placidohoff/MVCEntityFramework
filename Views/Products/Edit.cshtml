@@ -1,0 +1,82 @@
+﻿
+@model EFDbFirstApporachExample.Models.Product
+
+@{
+    ViewBag.Title = "Edit";
+    Layout = "~/Views/Shared/_LayoutPage1.cshtml";
+}
+
+<h2>Edit Products</h2>
+<form action="/products/edit/@Model.ProductID" method="post">
+    <div class="form-row row">
+        <div class="form-group col-md-6">
+            <label for="ProductName">Product Name</label>
+            <input type="hidden" name="ProductID" value="@Model.ProductID" />
+            <input type="text" class="form-control" id="ProductName" placeholder="Product Name" name="ProductName" value="@Model.ProductName" />
+        </div>
+        <div class="form-group col-md-6">
+            <label for="Price">Price</label>
+            <input type="text" class="form-control" id="Price" placeholder="Price" name="Price" value="@Model.Price" />
+        </div>
+    </div>
+
+    <div class="form-row row">
+        <div class="form-group col-md-6">
+            <label for="DateOfPurchase">Date of Purchase</label>
+            <input type="date" class="form-control" id="DateOfPurchase" placeholder="Date of Purchase" name="DateOfPurchase" value="@Model.DateOfPurchase" />
+        </div>
+        <div class="form-group col-md-6">
+            <label for="AvailabilityStatus">Availability Status</label>
+            <select class="form-control" id="AvailabilityStatus" name="AvailabilityStatus">
+                <option value="">Please Select</option>
+                <option value="InStock">In Stock</option>
+                <option value="OutOfStock ">Out of Stock</option>
+            </select>
+        </div>
+    </div>
+
+    <div class="form-row row">
+        <div class="form-group col-md-6">
+            <label for="CategoryID">Category ID</label>
+            <select class="form-control" id="CategoryID" placeholder="Category ID" name="CategoryID">
+                @foreach (var category in @ViewBag.Categories)
+                {
+                    if (category.CategoryID == Model.CategoryID)
+                    {
+                        <option value="@category.CategoryID" selected="selected">@category.CategoryName</option>
+                    }
+                    else
+                    {
+                        <option value="@category.CategoryID">@category.CategoryName</option>
+                    }
+
+                }
+            </select>
+        </div>
+        <div class="form-group col-md-6">
+            <label for="BrandID">Brand ID</label>
+            <select class="form-control" id="CategoryID" placeholder="Category ID" name="CategoryID">
+                @foreach (var brand in @ViewBag.Brands)
+                {
+                    if(brand.BrandID == Model.BrandID)
+                    {
+
+                    }
+                    <option value="@brand.BrandID">@brand.BrandName</option>
+                }
+            </select>
+        </div>
+     
+        <div class="form-group mx-2">
+            <div class="form-check mb-2">
+                <input class="form-check-input" type="checkbox" id="Active" name="Active" value="@Model.Active" />
+                <label class="form-check-label" for="Active">Active</label>
+            </div>
+
+        </div>
+    </div>
+
+    <button type="submit" class="btn btn-success">Save</button>
+    <a class="btn btn-danger" href="/products/index">Cancel</a>
+</form>
+
