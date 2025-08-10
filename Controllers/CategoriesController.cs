@@ -12,7 +12,7 @@ namespace EFDbFirstApporachExample.Controllers
         // GET: Categories
         public ActionResult Index()
         {
-            EFDBFirstDatabaseEntities db = new EFDBFirstDatabaseEntities();
+            CompanyDBContext db = new CompanyDBContext();
             List<Category> categories =  db.Categories.ToList();
             return View(categories);
         }

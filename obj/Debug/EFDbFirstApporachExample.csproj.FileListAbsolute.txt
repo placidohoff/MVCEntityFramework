@@ -1,3 +1,4 @@
+C:\Users\placi\source\repos\EFDbFirstApporachExample\EFDbFirstApporachExample\obj\Debug\EFDbFirstApporachExample.csproj.CoreCompileInputs.cache
 C:\Users\placi\source\repos\EFDbFirstApporachExample\EFDbFirstApporachExample\bin\EFDbFirstApporachExample.dll.config
 C:\Users\placi\source\repos\EFDbFirstApporachExample\EFDbFirstApporachExample\bin\EFDbFirstApporachExample.dll
 C:\Users\placi\source\repos\EFDbFirstApporachExample\EFDbFirstApporachExample\bin\EFDbFirstApporachExample.pdb
@@ -50,6 +51,8 @@ C:\Users\placi\source\repos\EFDbFirstApporachExample\EFDbFirstApporachExample\bi
 C:\Users\placi\source\repos\EFDbFirstApporachExample\EFDbFirstApporachExample\bin\roslyn\vbc.rsp
 C:\Users\placi\source\repos\EFDbFirstApporachExample\EFDbFirstApporachExample\bin\roslyn\VBCSCompiler.exe
 C:\Users\placi\source\repos\EFDbFirstApporachExample\EFDbFirstApporachExample\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\placi\source\repos\EFDbFirstApporachExample\EFDbFirstApporachExample\bin\EntityFramework.dll
+C:\Users\placi\source\repos\EFDbFirstApporachExample\EFDbFirstApporachExample\bin\EntityFramework.SqlServer.dll
 C:\Users\placi\source\repos\EFDbFirstApporachExample\EFDbFirstApporachExample\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
 C:\Users\placi\source\repos\EFDbFirstApporachExample\EFDbFirstApporachExample\bin\Microsoft.Web.Infrastructure.dll
 C:\Users\placi\source\repos\EFDbFirstApporachExample\EFDbFirstApporachExample\bin\System.Web.Helpers.dll
@@ -58,6 +61,8 @@ C:\Users\placi\source\repos\EFDbFirstApporachExample\EFDbFirstApporachExample\bi
 C:\Users\placi\source\repos\EFDbFirstApporachExample\EFDbFirstApporachExample\bin\System.Web.Webpages.Deployment.dll
 C:\Users\placi\source\repos\EFDbFirstApporachExample\EFDbFirstApporachExample\bin\System.Web.Webpages.dll
 C:\Users\placi\source\repos\EFDbFirstApporachExample\EFDbFirstApporachExample\bin\System.Web.Webpages.Razor.dll
+C:\Users\placi\source\repos\EFDbFirstApporachExample\EFDbFirstApporachExample\bin\EntityFramework.xml
+C:\Users\placi\source\repos\EFDbFirstApporachExample\EFDbFirstApporachExample\bin\EntityFramework.SqlServer.xml
 C:\Users\placi\source\repos\EFDbFirstApporachExample\EFDbFirstApporachExample\bin\System.Web.Razor.xml
 C:\Users\placi\source\repos\EFDbFirstApporachExample\EFDbFirstApporachExample\bin\System.Web.Webpages.xml
 C:\Users\placi\source\repos\EFDbFirstApporachExample\EFDbFirstApporachExample\bin\System.Web.Webpages.Deployment.xml
@@ -66,11 +71,9 @@ C:\Users\placi\source\repos\EFDbFirstApporachExample\EFDbFirstApporachExample\bi
 C:\Users\placi\source\repos\EFDbFirstApporachExample\EFDbFirstApporachExample\bin\System.Web.Mvc.xml
 C:\Users\placi\source\repos\EFDbFirstApporachExample\EFDbFirstApporachExample\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
 C:\Users\placi\source\repos\EFDbFirstApporachExample\EFDbFirstApporachExample\obj\Debug\EFDbFirstApporachExample.csprojAssemblyReference.cache
-C:\Users\placi\source\repos\EFDbFirstApporachExample\EFDbFirstApporachExample\obj\Debug\EFDbFirstApporachExample.csproj.CoreCompileInputs.cache
 C:\Users\placi\source\repos\EFDbFirstApporachExample\EFDbFirstApporachExample\obj\Debug\EFDbFirstApporachExample.csproj.CopyComplete
 C:\Users\placi\source\repos\EFDbFirstApporachExample\EFDbFirstApporachExample\obj\Debug\EFDbFirstApporachExample.dll
 C:\Users\placi\source\repos\EFDbFirstApporachExample\EFDbFirstApporachExample\obj\Debug\EFDbFirstApporachExample.pdb
-C:\Users\placi\source\repos\EFDbFirstApporachExample\EFDbFirstApporachExample\bin\EntityFramework.dll
-C:\Users\placi\source\repos\EFDbFirstApporachExample\EFDbFirstApporachExample\bin\EntityFramework.SqlServer.dll
-C:\Users\placi\source\repos\EFDbFirstApporachExample\EFDbFirstApporachExample\bin\EntityFramework.xml
-C:\Users\placi\source\repos\EFDbFirstApporachExample\EFDbFirstApporachExample\bin\EntityFramework.SqlServer.xml
+C:\Users\placi\source\repos\EFDbFirstApporachExample\EFDbFirstApporachExample\obj\Debug\EFDbFirstApporachExample.Migrations.InitialData.resources
+C:\Users\placi\source\repos\EFDbFirstApporachExample\EFDbFirstApporachExample\obj\Debug\EFDbFirstApporachExample.csproj.GenerateResource.cache
+C:\Users\placi\source\repos\EFDbFirstApporachExample\EFDbFirstApporachExample\obj\Debug\EFDbFirstApporachExample.Migrations.QuantityColumn.resources

@@ -20,7 +20,6 @@
     <EntitySetMapping Name="Products">
       <EntityTypeMapping TypeName="EFDBFirstDatabaseModel.Product">
         <MappingFragment StoreEntitySet="Products">
-          <ScalarProperty Name="Photo" ColumnName="Photo" />
           <ScalarProperty Name="ProductID" ColumnName="ProductID" />
           <ScalarProperty Name="ProductName" ColumnName="ProductName" />
           <ScalarProperty Name="Price" ColumnName="Price" />
@@ -29,6 +28,7 @@
           <ScalarProperty Name="CategoryID" ColumnName="CategoryID" />
           <ScalarProperty Name="BrandID" ColumnName="BrandID" />
           <ScalarProperty Name="Active" ColumnName="Active" />
+          <ScalarProperty Name="Photo" ColumnName="Photo" />
         </MappingFragment>
       </EntityTypeMapping>
     </EntitySetMapping>

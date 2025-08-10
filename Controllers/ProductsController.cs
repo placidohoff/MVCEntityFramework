@@ -14,7 +14,7 @@ namespace EFDbFirstApporachExample.Controllers
         // GET: Products
         public ActionResult Index(string search = "", string SortColumn = "ProductName", string IconClass="fa-sort-desc", int PageNo = 1)
         {
-            EFDBFirstDatabaseEntities db = new EFDBFirstDatabaseEntities();
+            CompanyDBContext db = new CompanyDBContext();
 
             //Conditional Display of items based on condition(s):
             //List<Product> products = db.Products.Where(item => item.CategoryID == 1 && item.Price >= 50000).ToList();
@@ -126,7 +126,7 @@ namespace EFDbFirstApporachExample.Controllers
         //Get Single Item
         public ActionResult Details(long id)
         {
-            EFDBFirstDatabaseEntities db = new EFDBFirstDatabaseEntities();
+            CompanyDBContext db = new CompanyDBContext();
             Product p = db.Products.Where(item => item.ProductID == id).FirstOrDefault();
             return View(p);
 
@@ -135,7 +135,7 @@ namespace EFDbFirstApporachExample.Controllers
         [HttpPost]
         public ActionResult Create(Product p)
         {
-            EFDBFirstDatabaseEntities db = new EFDBFirstDatabaseEntities();
+            CompanyDBContext db = new CompanyDBContext();
 
             /* Save Uploaded photo logic:
              * Form doing the submit must have 'enctype="multipart/form-data"'>
@@ -156,7 +156,7 @@ namespace EFDbFirstApporachExample.Controllers
         
         public ActionResult Create()
         {
-            EFDBFirstDatabaseEntities db = new EFDBFirstDatabaseEntities();
+            CompanyDBContext db = new CompanyDBContext();
             ViewBag.Categories = db.Categories.ToList();
             ViewBag.Brands = db.Brands.ToList();
 
@@ -166,7 +166,7 @@ namespace EFDbFirstApporachExample.Controllers
         
         public ActionResult Edit(long id)
         {
-            EFDBFirstDatabaseEntities db = new EFDBFirstDatabaseEntities();
+            CompanyDBContext db = new CompanyDBContext();
             Product existingProduct = db.Products.Where(item => item.ProductID == id).FirstOrDefault();
             ViewBag.Categories = db.Categories.ToList();
             ViewBag.Brands = db.Brands.ToList();
@@ -183,7 +183,7 @@ namespace EFDbFirstApporachExample.Controllers
         [HttpPost]
         public ActionResult Edit(Product p)
         {
-            EFDBFirstDatabaseEntities db = new EFDBFirstDatabaseEntities();
+            CompanyDBContext db = new CompanyDBContext();
             Product existingProduct = db.Products.Where(item => item.ProductID == p.ProductID).FirstOrDefault();
 
             //Assign new values for the Product with the matching ID.
@@ -202,7 +202,7 @@ namespace EFDbFirstApporachExample.Controllers
         
         public ActionResult Delete(long id)
         {
-            EFDBFirstDatabaseEntities db = new EFDBFirstDatabaseEntities();
+            CompanyDBContext db = new CompanyDBContext();
             Product existingProduct = db.Products.Where(item => item.ProductID == id).FirstOrDefault();
 
             return View(existingProduct);
@@ -211,7 +211,7 @@ namespace EFDbFirstApporachExample.Controllers
         [HttpPost]
         public ActionResult Delete(long id, Product p)
         {
-            EFDBFirstDatabaseEntities db = new EFDBFirstDatabaseEntities();
+            CompanyDBContext db = new CompanyDBContext();
             Product existingProduct = db.Products.Where(item => item.ProductID == id).FirstOrDefault();
             db.Products.Remove(existingProduct);
             db.SaveChanges();
